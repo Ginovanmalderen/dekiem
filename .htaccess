@@ -1,0 +1,14 @@
+# Gegenereerd door seo.py uit seo.json + scholen/olv-bao-tienen.json
+# Niet handmatig aanpassen: wijzig het profiel en draai seo.py opnieuw.
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# http -> https en elke andere hostnaam -> canonieke host
+RewriteCond %{HTTP_HOST} !^basisschoololv\.viatienen\.be$ [NC,OR]
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://basisschoololv.viatienen.be%{REQUEST_URI} [R=301,L]
+</IfModule>
