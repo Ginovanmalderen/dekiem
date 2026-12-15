@@ -1,0 +1,17 @@
+/* OLV BaO – Tienen — schoolspecifiek. Laadt na aura-base.css. */
+:root{ /* eigen accenten, indien nodig */ }
+body{background:var(--wit)}          /* of var(--warmwit) zoals de oudere build */
+.brand img{height:46px;width:auto}   /* woordmerk in de header */
+@media (max-width:860px){.brand img{height:38px}}
+
+.team-band{margin:0 0 clamp(28px,4vw,44px);border-radius:var(--r-lg);overflow:hidden;background:var(--oranje-50)}
+.team-band img{display:block;width:100%;height:auto}
+.team-band figcaption{padding:.8rem 1rem;font-size:.86rem;color:var(--bruin-60);font-weight:600}
+
+/* e-mailadres onder de rol, op een eigen regel */
+.persoon-mail{display:block;margin:.2rem .85rem .9rem;font-size:.8rem;font-weight:600;color:var(--bruin-60);text-decoration:underline;text-underline-offset:2px;word-break:normal;overflow-wrap:break-word}
+.persoon-mail:hover{color:var(--oranje-600)}
+
+/* klavertje-vier-illustratie in de sectiekop */
+.klaver-figuur{max-width:250px;margin:clamp(10px,2vw,20px) auto clamp(24px,3vw,36px);padding:clamp(12px,2vw,20px);background:var(--warmwit);border-radius:var(--r-md)}
+.klaver-figuur img{width:100%;height:auto;display:block}
