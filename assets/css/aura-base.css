@@ -131,8 +131,12 @@ table{border-collapse:collapse; width:100%}
 .skip:focus{left:0}
 /* Een e-mailadres in een nowrap-link (.nu) kan breder zijn dan zijn kaart — 30+ tekens
    in een 335 px-kolom liep 86 px buiten het scherm bij 390 px. Adressen mogen afbreken,
-   telefoonnummers blijven nowrap. */
-a[href^="mailto:"].nu{white-space:normal;overflow-wrap:anywhere}
+   telefoonnummers blijven nowrap.
+   break-word (niet anywhere): zo breekt de browser eerst op de <wbr>-punten in het adres
+   (na een punt in het deel voor de @ en vóór de @) en pas in laatste instantie midden in
+   een stuk. Met anywhere bleef er bij contact.html van Sint-Leonardus één letter 'e' op de
+   tweede regel staan. */
+a[href^="mailto:"].nu{white-space:normal;overflow-wrap:break-word}
 .visually-hidden{position:absolute!important; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap}
 
 .eyebrow{
@@ -140,9 +144,32 @@ a[href^="mailto:"].nu{white-space:normal;overflow-wrap:anywhere}
   font-size:.78rem; font-weight:800; letter-spacing:.13em; text-transform:uppercase;
   color:var(--oranje-600);
 }
-.eyebrow::before{content:""; width:26px; height:3px; border-radius:2px; background:var(--oranje)}
+/* Rubrieklabel. Het streepje is sinds 29-11-2026 het schoolmerk: een 13 px vierkant
+   met favicon.svg als achtergrondafbeelding. Bewust géén masker: een mask dat naar
+   een lokaal bestand verwijst, laadt niet in elke browser (o.a. wanneer iemand de
+   zip uitpakt en index.html van schijf opent) en dan blijft er een lege plek staan.
+   Een achtergrondafbeelding rendert overal, ook via file://.
+   13 px naast tekst van 12,5 px: bovenkant op de kapitaalhoogte, onderkant net onder
+   de basislijn. flex:0 0 auto houdt het merk vierkant als de rubriektekst over twee
+   regels loopt; align-self:flex-start + marge houdt het dan op de eerste regel in
+   plaats van tussen de regels.
+   Op de gekleurde banden staat het merk niet: het is oranje-op-transparant en zou
+   daar wegvallen. Daar blijft het oude streepje staan (wit op oranje/paars, bruin op
+   de oranjetint) — zelfde vorm, andere vulling, geen tweede bestand nodig. */
+.eyebrow::before{
+  content:""; width:13px; height:13px; border-radius:0;
+  flex:0 0 auto; align-self:flex-start; margin-top:4px;
+  background:url("../img/favicon.svg") center / contain no-repeat;
+}
 .section--oranje .eyebrow,.section--paars .eyebrow{color:#fff}
+.section--oranje .eyebrow::before,.section--paars .eyebrow::before,
+.section--tint .eyebrow::before{
+  width:26px; height:3px; border-radius:2px;
+  align-self:center; margin-top:0;
+  background:none;
+}
 .section--oranje .eyebrow::before,.section--paars .eyebrow::before{background:rgba(255,255,255,.7)}
+.section--tint .eyebrow::before{background:var(--bruin)}
 
 .h2{font-size:clamp(2rem, 3.6vw, 3.25rem); line-height:1.12; letter-spacing:-.012em}
 .h2--xl{font-size:clamp(2.3rem, 5vw, 3.75rem)}
@@ -164,6 +191,10 @@ a[href^="mailto:"].nu{white-space:normal;overflow-wrap:anywhere}
 .prose li+li{margin-top:.35em}
 .prose li::marker{color:var(--oranje)}
 .prose a{text-decoration:underline; text-underline-offset:3px}
+/* Het schoolbestuur-blok onderaan contact.html staat in .prose (18 px), terwijl de
+   contactkaarten erboven .contact-card p (.95rem, 15,2 px) gebruiken; dat maakte het
+   bestuursblok groter dan de kaarten. Zelfde maat als de kaarten, vlootbreed. */
+#bestuur .prose p{font-size:.95rem}
 
 /* ---------- Knoppen ---------- */
 .btn{
@@ -249,8 +280,14 @@ a[href^="mailto:"].nu{white-space:normal;overflow-wrap:anywhere}
 }
 .nav a:hover{background:var(--warmwit)}
 .nav a:hover::after{transform:scaleX(1)}
-.nav a[aria-current="page"]{color:var(--oranje-600)}
-.nav a[aria-current="page"]::after{transform:scaleX(1)}
+.nav a[aria-current="page"]:not(.btn){color:var(--oranje-600)}
+.nav a[aria-current="page"]:not(.btn)::after{transform:scaleX(1)}
+/* Een knop in de navigatie (de CTA "Inschrijven") houdt de kleuren van .btn--primair: witte
+   tekst op oranje, ook wanneer die pagina de huidige is. Zonder deze regel wint de kleur van
+   .nav a (bruin) of, op de huidige pagina, die van .nav a[aria-current] (oranje-op-oranje). */
+.nav a.btn{color:#fff}
+.nav a.btn:hover{background:var(--oranje-600); color:#fff}
+.nav a.btn::after{display:none}
 .header-cta{display:flex; align-items:center; gap:10px; flex:none}
 .header-cta .btn{padding:12px 18px; font-size:.88rem}
 .burger{
@@ -432,8 +469,8 @@ a[href^="mailto:"].nu{white-space:normal;overflow-wrap:anywhere}
   content:""; display:block; flex:0 0 100%;
   width:clamp(44px, 4vw, 60px); height:clamp(44px, 4vw, 60px);
   margin-bottom:.85rem; background:var(--bruin);
-  -webkit-mask:url(../img/aura-merk.png) no-repeat left center/contain;
-  mask:url(../img/aura-merk.png) no-repeat left center/contain;
+  -webkit-mask:url("../img/aura-merk.png") no-repeat left center/contain;
+  mask:url("../img/aura-merk.png") no-repeat left center/contain;
 }
 @media (max-width:860px){.band .inner{grid-template-columns:1fr; gap:22px}}
 /* De quote-band op de primaire kleur: 88 % wit haalt de contrastnorm niet op
@@ -629,6 +666,11 @@ table.data td strong{font-weight:700}
 .form .row{display:grid; grid-template-columns:1fr 1fr; gap:16px}
 @media (max-width:560px){.form .row{grid-template-columns:1fr}}
 .form .hint{font-size:.8rem; color:var(--bruin-60)}
+/* Aanvinkvakje in een formulier: .field input geeft élk invoerveld padding en volle breedte,
+   dus een checkbox krijgt een eigen rij met een klein, vierkant vakje. */
+.field-check{display:flex; gap:11px; align-items:flex-start}
+.field-check input{width:18px; height:18px; min-width:18px; margin:3px 0 0; padding:0; accent-color:var(--oranje)}
+.field-check label{font-size:.9rem; font-weight:600; line-height:1.45}
 .map{border-radius:var(--r-lg); overflow:hidden; border:1px solid var(--bruin-08); background:#fff; height:100%; min-height:340px; position:relative}
 .map iframe{width:100%; height:100%; min-height:340px; border:0}
 .map img{width:100%; height:100%; min-height:340px; object-fit:cover}
@@ -667,6 +709,18 @@ table.data td strong{font-weight:700}
 .cal-card li.vrij .d{color:var(--paars-500)}
 .cal-noot{margin-top:20px; font-size:.86rem; color:var(--bruin-60); display:flex; gap:10px; align-items:flex-start}
 .cal-noot svg{width:16px; height:16px; flex:none; margin-top:4px; color:var(--oranje)}
+/* kalender.py: regel 2 van een event (uur, locatie) en de legende boven het raster */
+.cal-card .tijd{display:block; font-size:.78rem; font-weight:600; color:var(--bruin-60); font-variant-numeric:tabular-nums; margin-top:3px}
+.cal-card .waar{display:block; font-size:.8rem; color:var(--bruin-60); margin-top:2px}
+.cal-card li.vrij{background:var(--paars-50); margin-inline:-10px; padding:7px 10px; border-radius:9px}
+.cal-card li.vrij .d{color:var(--paars-500)}
+.kal-bron{font-size:.86rem; color:var(--bruin-60)}
+.kal-bron a{color:var(--oranje-800); font-weight:700}
+.kal-legende{display:flex; flex-wrap:wrap; gap:10px 24px; margin-top:22px; padding:0; list-style:none; font-size:.86rem; color:var(--bruin-60)}
+.kal-legende li{display:flex; align-items:center; gap:9px}
+.kal-legende .stip{width:14px; height:14px; flex:none; border-radius:3px; border:1px solid var(--bruin-12); background:#fff}
+.kal-legende .stip--vak{background:var(--warmwit); border-color:var(--oranje-100)}
+.kal-legende .stip--vrij{background:var(--paars-50); border-color:var(--paars-100)}
 
 /* ---------- Fotoband ---------- */
 .fotoband{display:grid; grid-template-columns:1.15fr 1fr 1fr; gap:14px}
@@ -934,13 +988,13 @@ h4{font-size:1.05rem}
 .section--scheur::before{
   content:""; position:absolute; left:0; right:0; bottom:100%; height:var(--scheur-h);
   background:inherit; pointer-events:none;
-  -webkit-mask:url(../img/scheur-boven.svg) no-repeat 0 0/100% 100%;
-  mask:url(../img/scheur-boven.svg) no-repeat 0 0/100% 100%;
+  -webkit-mask:url("../img/scheur-boven.svg") no-repeat 0 0/100% 100%;
+  mask:url("../img/scheur-boven.svg") no-repeat 0 0/100% 100%;
 }
 
 .section--scheur-masker{
-  -webkit-mask-image:url(../img/scheur-boven.svg), linear-gradient(#000,#000);
-  mask-image:url(../img/scheur-boven.svg), linear-gradient(#000,#000);
+  -webkit-mask-image:url("../img/scheur-boven.svg"), linear-gradient(#000,#000);
+  mask-image:url("../img/scheur-boven.svg"), linear-gradient(#000,#000);
   -webkit-mask-repeat:repeat-x, no-repeat; mask-repeat:repeat-x, no-repeat;
   -webkit-mask-size:1440px var(--scheur-h), 100% calc(100% - var(--scheur-h));
   mask-size:1440px var(--scheur-h), 100% calc(100% - var(--scheur-h));
@@ -949,8 +1003,8 @@ h4{font-size:1.05rem}
 
 /* Foto die onderaan in de volgende sectie uitrachelt */
 .foto--scheur{
-  -webkit-mask-image:url(../img/scheur-onder.svg), linear-gradient(#000,#000);
-  mask-image:url(../img/scheur-onder.svg), linear-gradient(#000,#000);
+  -webkit-mask-image:url("../img/scheur-onder.svg"), linear-gradient(#000,#000);
+  mask-image:url("../img/scheur-onder.svg"), linear-gradient(#000,#000);
   -webkit-mask-repeat:no-repeat, no-repeat; mask-repeat:no-repeat, no-repeat;
   -webkit-mask-size:100% var(--scheur-h), 100% calc(100% - var(--scheur-h));
   mask-size:100% var(--scheur-h), 100% calc(100% - var(--scheur-h));
@@ -965,7 +1019,8 @@ h4{font-size:1.05rem}
 /* ---- Grote vlakken in de lichte oranjetint (oranje-300), tekst donkerbruin */
 .section--tint{background:#ff840a; color:var(--bruin)}
 .section--tint .eyebrow{color:var(--bruin)}
-.section--tint .eyebrow::before{background:var(--bruin)}
+/* Het streepje op deze band wordt verderop in dit bestand gezet (bij .eyebrow) —
+   hier geen tweede regel, anders staan er twee dezelfde declaraties. */
 .section--tint .lead{color:rgba(46,11,12,.82)}
 .section--tint h1,.section--tint h2,.section--tint h3{color:var(--bruin)}
 
@@ -995,4 +1050,34 @@ h4{font-size:1.05rem}
 @media (max-width:860px){
   .footer-contact__head{grid-template-columns:1fr;gap:1rem}
   .footer-seats{grid-template-columns:1fr}
+}
+
+/* ==========================================================================
+   Vlootcorrectie 29-11-2026 — twee fouten die op elke school voorkwamen
+   ========================================================================== */
+
+/* 1. Ankers niet onder de vaste header.
+   De header is op desktop twee rijen hoog (topbalk + logo + nav op rij 2). Zonder scroll-marge
+   schuift de kop van de doelpagina achter de balk zodra je via een anker binnenkomt — precies
+   wat er gebeurde als je op "Kom kennismaken" klikte en op #afspraak landde. */
+main [id]{scroll-margin-top:180px}
+@media (max-width:1040px){main [id]{scroll-margin-top:110px}}
+
+/* 2. De nav past ook kort boven de menu-breakpoint.
+   Zeven items plus de CTA passen tussen 1041 px en ~1250 px niet altijd op één rij: de CTA liep
+   voorbij de rand van het scherm ("Kom kennismaken" half afgesneden) of de navinhoud liep buiten
+   zijn eigen box. Laat padding en lettergrootte daar meeschalen in plaats van een extra
+   breakpoint te zetten; boven ~1250 px verandert er niets. */
+@media (min-width:1041px){
+  .nav{gap:0}
+  .nav a{
+    padding-inline:clamp(7px,0.85vw,14px);
+    font-size:clamp(.82rem,0.32vw + .70rem,1rem);
+    letter-spacing:.02em;
+  }
+  .nav a::after{left:clamp(7px,0.85vw,14px); right:clamp(7px,0.85vw,14px)}
+  .nav a.header-cta{
+    padding-inline:clamp(11px,1.15vw,18px);
+    font-size:clamp(.8rem,0.2vw + .74rem,.88rem);
+  }
 }
