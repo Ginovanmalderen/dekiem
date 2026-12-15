@@ -35,4 +35,4 @@ Disallow: /
 User-agent: omgili
 Disallow: /
 
-Sitemap: https://basisschoololv.viatienen.be/sitemap.xml
+Sitemap: https://gvbszoutleeuw.be/sitemap.xml
