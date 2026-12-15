@@ -1,6 +1,6 @@
 # Aura Scholen vzw – OLV BaO – Tienen
 
-> OLV BaO – Tienen is een warme basisschool aan de rand van Tienen, vlot bereikbaar te voet, per fiets en met het openbaar vervoer.
+> OLV BaO – Tienen is een warme basisschool aan de rand van Tienen, vlot bereikbaar te voet, per fiets en met het openbaar vervoer. (proef testserver)
 > Een school van Aura Scholen vzw — https://aurascholen.be/
 
 ## Kernfeiten
