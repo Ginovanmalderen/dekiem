@@ -13,9 +13,8 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/opensans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/aura-base.css">
+<link rel="stylesheet" href="assets/css/aura-platform.css">
 <link rel="stylesheet" href="assets/css/school.css">
-<script>document.documentElement.classList.add('js');</script>
-<!-- seo:begin - gegenereerd door seo.py, niet handmatig aanpassen -->
 <link rel="canonical" href="https://basisschoololv.viatienen.be/onderwijsaanbod.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="nl_BE">
@@ -30,6 +29,33 @@
  "@context": "https://schema.org",
  "@graph": [
   {
+   "@type": "School",
+   "@id": "https://basisschoololv.viatienen.be/#school",
+   "name": "OLV BaO – Tienen",
+   "alternateName": "OLV BaO – TIENEN",
+   "url": "https://basisschoololv.viatienen.be/",
+   "description": "OLV BaO – Tienen is een warme basisschool aan de rand van Tienen, vlot bereikbaar te voet, per fiets en met het openbaar vervoer.",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rijschoolstraat 2",
+    "postalCode": "3300",
+    "addressLocality": "Tienen",
+    "addressCountry": "BE"
+   },
+   "parentOrganization": {
+    "@type": "Organization",
+    "name": "Aura Scholen vzw",
+    "url": "https://aurascholen.be"
+   },
+   "sameAs": [
+    "https://aurascholen.be"
+   ],
+   "telephone": "+32 16 81 48 10",
+   "email": "olv@aurascholen.be",
+   "image": "https://basisschoololv.viatienen.be/assets/img/og-beeld.jpg",
+   "logo": "https://basisschoololv.viatienen.be/assets/img/olv-bao-tienen-kleur.svg"
+  },
+  {
    "@type": "WebPage",
    "@id": "https://basisschoololv.viatienen.be/onderwijsaanbod.html#webpage",
    "url": "https://basisschoololv.viatienen.be/onderwijsaanbod.html",
@@ -38,31 +64,13 @@
    "inLanguage": "nl-BE",
    "isPartOf": {
     "@type": "WebSite",
-    "name": "olv-tienen",
+    "name": "OLV BaO – Tienen",
     "url": "https://basisschoololv.viatienen.be/"
    }
-  },
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Welkom",
-     "item": "https://basisschoololv.viatienen.be/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Onderwijsaanbod",
-     "item": "https://basisschoololv.viatienen.be/onderwijsaanbod.html"
-    }
-   ]
   }
  ]
 }
 </script>
-<!-- seo:eind -->
 </head>
 <body>
 <a class="skip" href="#main">Naar de inhoud</a>
@@ -106,7 +114,7 @@
         <nav class="kruimel" aria-label="Kruimelpad">
           <ol>
             <li><a href="index.html">Home</a></li>
-            <li><span>Onderwijsaanbod</span></li>
+            <li><span aria-current="page">Onderwijsaanbod</span></li>
           </ol>
         </nav>
         <h1 id="pagina-titel">Onderwijsaanbod</h1>
@@ -115,45 +123,43 @@
     </div>
   </section>
 
-  <section class="section section--wit" aria-labelledby="aanbod-titel">
+  <section class="section section--wit" aria-labelledby="wat-je-kind-bij-titel">
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Ons aanbod</span>
-        <h2 class="h2" id="aanbod-titel">Wat je kind bij ons beleeft</h2>
+        <h2 class="h2" id="wat-je-kind-bij-titel">Wat je kind bij ons beleeft</h2>
       </div>
-
-      <div class="split" style="margin-bottom:clamp(24px,3vw,40px)">
+      <div class="split">
         <div class="prose">
-          <h3>Meerdaagse uitstappen</h3>
-          <p>Het tweede leerjaar gaat jaarlijks op boerderijklassen, het derde leerjaar jaarlijks op zeeklassen en het vijfde en zesde leerjaar tweejaarlijks op bosklassen. Verbondenheid, samen dingen ontdekken en een stevige portie plezier staan steeds centraal.</p>
+          <h3>Meerdaagse uitstappen</h3><p>Het tweede leerjaar gaat jaarlijks op boerderijklassen, het derde leerjaar jaarlijks op zeeklassen en het vijfde en zesde leerjaar tweejaarlijks op bosklassen. Verbondenheid, samen dingen ontdekken en een stevige portie plezier staan steeds centraal.</p>
         </div>
         <figure class="foto">
-          <img src="assets/img/uitstap-bosklassen.jpg" width="1000" height="666" loading="lazy" alt="Kinderen tijdens de bosklassen tussen de hoge bomen in een bos">
+          <img src="assets/img/uitstap-bosklassen.jpg" alt="Kinderen tijdens de bosklassen tussen de hoge bomen in een bos" width="1000" height="666" loading="lazy">
         </figure>
       </div>
-
       <div class="cards">
-        <article class="card card--pad">
+        <article class="card card--pad reveal">
           <h3>Brede school</h3>
           <p>Samenwerking met cultuurpartners vinden we belangrijk. We organiseren activiteiten met de muziekacademie Tienen, CC De Kruisboog, de bibliotheek, de toeristische dienst en onze Tiense stadsakker.</p>
         </article>
-        <article class="card card--pad">
+        <article class="card card--pad reveal">
           <h3>Verkeersveilige school</h3>
           <p>We helpen de kinderen opgroeien tot veilige voetgangers en fietsers met Strapdag, Helm op Fluo top, fietsmaanden tijdens LO, fiets- en voetgangersbrevetten, online verkeerstoetsen en uitstappen met de fiets. Samen met VSV streven we elk jaar naar het behalen van ons diploma.</p>
         </article>
-        <article class="card card--pad">
+        <article class="card card--pad reveal">
           <h3>Oog voor Lekkers</h3>
-          <p>We zijn ingeschreven in het project Oog voor Lekkers: de kinderen krijgen wekelijks een stuk fruit van de school. De ouderraad ondersteunt dit project financieel.</p><p><a class="link-arrow" href="assets/docs/fruitkalender-2026-2027.pdf">Fruit- en groentenkalender (PDF, 59 kB) <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+          <p>We zijn ingeschreven in het project Oog voor Lekkers: de kinderen krijgen wekelijks een stuk fruit van de school. De ouderraad ondersteunt dit project financieel.</p>
+          <p><a class="link-arrow" href="assets/docs/fruitkalender-2026-2027.pdf">Fruit- en groentenkalender (PDF, 59 kB) <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
         </article>
-        <article class="card card--pad">
+        <article class="card card--pad reveal">
           <h3>Milieubewuste school</h3>
           <p>We zijn een MOS-school die samen met de leerlingen, het schoolteam en het netwerk van de school een duurzame leer- en leefomgeving creëert.</p>
         </article>
-        <article class="card card--pad">
+        <article class="card card--pad reveal">
           <h3>Leesfeest</h3>
           <p>Tijdens het (mini-)leesfeest genieten de kinderen meerdere keren per week van een rustig leesmoment, in hun klas of samen met hun leerjaar, met teksten op hun leesniveau. Op schoolniveau lezen alle klassen ook samen stil. Zo verbeteren we de leesvaardigheid en de woordenschat.</p>
         </article>
-        <article class="card card--pad">
+        <article class="card card--pad reveal">
           <h3>Sportsnack</h3>
           <p>SportSNACK staat voor Sportief Naschools ACtieve Kids en stimuleert beweging en sport in de naschoolse opvang. Wekelijks geeft meester Kevin een les voor kinderen vanaf het tweede leerjaar, van 15.45 tot 16.45 uur.</p>
         </article>
@@ -161,35 +167,29 @@
     </div>
   </section>
 
-  <section class="section section--warm section--torn" aria-labelledby="zwemmen-titel">
+  <section class="section section--warm section--torn" aria-labelledby="vanaf-het-eerste-leerjaar-titel">
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Zwemmen</span>
-        <h2 class="h2" id="zwemmen-titel">Vanaf het eerste leerjaar naar het zwembad</h2>
+        <h2 class="h2" id="vanaf-het-eerste-leerjaar-titel">Vanaf het eerste leerjaar naar het zwembad</h2>
       </div>
-
       <div class="split">
         <div class="prose">
-          <p>Vanaf het eerste leerjaar gaan de leerlingen om de veertien dagen naar het stedelijk zwembad.</p>
-          <p>Het zwembad legt, volgens het zwemniveau van de leerling, een badmuts in een bepaalde kleur op. Het eerste leerjaar zwemt gratis, de badmuts wordt wel aangerekend.</p>
+          <p>Vanaf het eerste leerjaar gaan de leerlingen om de veertien dagen naar het stedelijk zwembad.</p><p>Het zwembad legt, volgens het zwemniveau van de leerling, een badmuts in een bepaalde kleur op. Het eerste leerjaar zwemt gratis, de badmuts wordt wel aangerekend.</p>
         </div>
         <div class="info info--warm">
           <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c0-3 2.5-5.2 5.5-5.2s5.5 2.2 5.5 5.2"/><path d="M16 5.2a3.2 3.2 0 0 1 0 6.1"/><path d="M17.5 14.9c2 .5 3.5 2.3 3.5 4.6"/></svg> Wat neemt je kind mee?</h3>
-          <ul>
-            <li>Twee handdoeken (een grote en een kleine)</li>
-            <li>Een zwempak (geen bikini of short)</li>
-            <li>Een paar droge kousen</li>
-          </ul>
+          <ul><li>Twee handdoeken (een grote en een kleine)</li><li>Een zwempak (geen bikini of short)</li><li>Een paar droge kousen</li></ul>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section section--tight section--wit" aria-labelledby="cta-titel">
+  <section class="section section--wit section--tight" aria-labelledby="meer-praktische-info-nodig-titel">
     <div class="wrap">
       <div class="cta">
         <div>
-          <h2 id="cta-titel">Meer praktische info nodig?</h2>
+          <h2 id="meer-praktische-info-nodig-titel">Meer praktische info nodig?</h2>
           <p>Bekijk de schooluren, de opvang en de kosten, of lees het schoolreglement.</p>
         </div>
         <div class="btn-row">
@@ -212,16 +212,11 @@
       <div class="footer-seats">
         <div class="footer-seat">
           <h3>De school</h3>
-          <p><strong>OLV BaO – Tienen</strong>Rijschoolstraat 2, 3300 Tienen<br>
-            <a href="tel:+3216814810" class="nu">016 81 48 10</a><br>
-            <a href="mailto:olv@aurascholen.be" class="nu">olv@aurascholen.be</a></p>
+          <p><strong>OLV BaO – Tienen</strong>Rijschoolstraat 2, 3300 Tienen<br> <a class="nu" href="tel:+3216814810">016 81 48 10</a><br> <a class="nu" href="mailto:olv@aurascholen.be">olv@aurascholen.be</a></p>
         </div>
         <div class="footer-seat">
           <h3>Schoolbestuur</h3>
-          <p><strong>Aura Scholen vzw — maatschappelijke zetel</strong>Stationsstraat 16, 3440 Zoutleeuw<br>
-            <a href="tel:+3211599200" class="nu">+32 11 59 92 00</a></p>
-          <p style="margin-top:.7rem"><strong>Secretariaat</strong>Waaibergstraat 41, 3300 Tienen<br>
-            <a href="tel:+3216768410" class="nu">+32 16 76 84 10</a></p>
+          <p><strong>Aura Scholen vzw — maatschappelijke zetel</strong>Stationsstraat 16, 3440 Zoutleeuw<br><a class="nu" href="tel:+3211599200">+32 11 59 92 00</a></p><p><strong>Secretariaat</strong>Waaibergstraat 41, 3300 Tienen<br><a class="nu" href="tel:+3216768410">+32 16 76 84 10</a></p>
         </div>
       </div>
     </div>

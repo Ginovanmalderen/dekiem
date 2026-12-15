@@ -13,9 +13,8 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/opensans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/aura-base.css">
+<link rel="stylesheet" href="assets/css/aura-platform.css">
 <link rel="stylesheet" href="assets/css/school.css">
-<script>document.documentElement.classList.add('js');</script>
-<!-- seo:begin - gegenereerd door seo.py, niet handmatig aanpassen -->
 <link rel="canonical" href="https://basisschoololv.viatienen.be/contact.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="nl_BE">
@@ -30,6 +29,33 @@
  "@context": "https://schema.org",
  "@graph": [
   {
+   "@type": "School",
+   "@id": "https://basisschoololv.viatienen.be/#school",
+   "name": "OLV BaO – Tienen",
+   "alternateName": "OLV BaO – TIENEN",
+   "url": "https://basisschoololv.viatienen.be/",
+   "description": "OLV BaO – Tienen is een warme basisschool aan de rand van Tienen, vlot bereikbaar te voet, per fiets en met het openbaar vervoer.",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rijschoolstraat 2",
+    "postalCode": "3300",
+    "addressLocality": "Tienen",
+    "addressCountry": "BE"
+   },
+   "parentOrganization": {
+    "@type": "Organization",
+    "name": "Aura Scholen vzw",
+    "url": "https://aurascholen.be"
+   },
+   "sameAs": [
+    "https://aurascholen.be"
+   ],
+   "telephone": "+32 16 81 48 10",
+   "email": "olv@aurascholen.be",
+   "image": "https://basisschoololv.viatienen.be/assets/img/og-beeld.jpg",
+   "logo": "https://basisschoololv.viatienen.be/assets/img/olv-bao-tienen-kleur.svg"
+  },
+  {
    "@type": "WebPage",
    "@id": "https://basisschoololv.viatienen.be/contact.html#webpage",
    "url": "https://basisschoololv.viatienen.be/contact.html",
@@ -38,31 +64,13 @@
    "inLanguage": "nl-BE",
    "isPartOf": {
     "@type": "WebSite",
-    "name": "olv-tienen",
+    "name": "OLV BaO – Tienen",
     "url": "https://basisschoololv.viatienen.be/"
    }
-  },
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Welkom",
-     "item": "https://basisschoololv.viatienen.be/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Contact",
-     "item": "https://basisschoololv.viatienen.be/contact.html"
-    }
-   ]
   }
  ]
 }
 </script>
-<!-- seo:eind -->
 </head>
 <body>
 <a class="skip" href="#main">Naar de inhoud</a>
@@ -106,7 +114,7 @@
         <nav class="kruimel" aria-label="Kruimelpad">
           <ol>
             <li><a href="index.html">Home</a></li>
-            <li><span>Contact</span></li>
+            <li><span aria-current="page">Contact</span></li>
           </ol>
         </nav>
         <h1 id="pagina-titel">Contact</h1>
@@ -115,31 +123,27 @@
     </div>
   </section>
 
-  <section class="section section--wit" aria-labelledby="cards-titel">
+  <section class="section section--wit" aria-labelledby="wie-je-waarvoor-contacteert-titel">
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Rechtstreeks</span>
-        <h2 class="h2" id="cards-titel">Wie je waarvoor contacteert</h2>
+        <h2 class="h2" id="wie-je-waarvoor-contacteert-titel">Wie je waarvoor contacteert</h2>
       </div>
-
       <div class="contact-cards">
         <div class="contact-card">
           <span class="kicker kicker--oranje">De school</span>
-          <p class="big"><a href="tel:+3216814810" class="nu">016 81 48 10</a></p>
-          <p>OLV BaO – Tienen<br>Rijschoolstraat 2<br>3300 Tienen</p>
-          <p><a href="mailto:olv@aurascholen.be" class="nu">olv@aurascholen.be</a></p>
+          <p class="big"><a class="nu" href="tel:+3216814810">016 81 48 10</a></p>
+          <p>OLV BaO – Tienen<br>Rijschoolstraat 2<br>3300 Tienen</p><p><a class="nu" href="mailto:olv@aurascholen.be">olv@aurascholen.be</a></p>
         </div>
         <div class="contact-card">
           <span class="kicker kicker--oranje">Directie</span>
           <p class="big">Ilse Doucet</p>
-          <p>Directie</p>
-          <p><a href="mailto:directie.olv@aurascholen.be" class="nu">directie.olv@aurascholen.be</a></p>
+          <p>Directie</p><p><a class="nu" href="mailto:directie.olv@aurascholen.be">directie.olv@aurascholen.be</a></p>
         </div>
         <div class="contact-card">
           <span class="kicker kicker--oranje">Zorgcoördinatie</span>
           <p class="big">Ellen Ceusters en Evelien Royen</p>
-          <p>Ellen Ceusters, kleuterschool<br><a href="mailto:ellen.ceusters@aurascholen.be" class="nu">ellen.ceusters@aurascholen.be</a></p>
-          <p>Evelien Royen, lagere school<br><a href="mailto:evelien.royen@aurascholen.be" class="nu">evelien.royen@aurascholen.be</a></p>
+          <p>Ellen Ceusters, kleuterschool<br><a class="nu" href="mailto:ellen.ceusters@aurascholen.be">ellen.ceusters@aurascholen.be</a></p><p>Evelien Royen, lagere school<br><a class="nu" href="mailto:evelien.royen@aurascholen.be">evelien.royen@aurascholen.be</a></p>
         </div>
       </div>
     </div>
@@ -152,9 +156,8 @@
         <h2 class="h2" id="ligging-titel">Waar je ons vindt</h2>
         <p class="lead">De school is vlot bereikbaar met het openbaar vervoer en de auto, met een ruime parking naast de school.</p>
       </div>
-
       <div class="contact-grid">
-        <div>
+        <div class="kolom">
           <div class="map">
             <img src="assets/img/kaart.jpg" alt="Kaart van Tienen met een oranje markering bij de school in de Rijschoolstraat" width="1200" height="600" loading="lazy">
             <span class="kaart-credit">Kaart © OpenStreetMap</span>
@@ -178,20 +181,16 @@
         <span class="eyebrow">Opvang en CLB</span>
         <h2 class="h2" id="partners-titel">Samenwerking rond de school</h2>
       </div>
-
-      <div class="contact-cards" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+      <div class="contact-cards">
         <div class="contact-card">
           <span class="kicker kicker--oranje">Opvang</span>
           <p class="big">Ferm buitenschoolse kinderopvang</p>
-          <p>Broedersstraat 6 bus 2<br>3300 Tienen<br><a href="tel:+3216781320" class="nu">016 78 13 20</a></p>
-          <p><a href="mailto:bko.tienen@samenferm.be" class="nu">bko.tienen@samenferm.be</a></p>
+          <p>Broedersstraat 6 bus 2<br>3300 Tienen<br><a class="nu" href="tel:+3216781320">016 78 13 20</a></p><p><a class="nu" href="mailto:bko.tienen@samenferm.be">bko.tienen@samenferm.be</a></p>
         </div>
         <div class="contact-card">
           <span class="kicker kicker--oranje">CLB</span>
           <p class="big">Vrij CLB Brabant Oost</p>
-          <p>Vestigingsplaats Tienen<br>Veldbornstraat 18<br>3300 Tienen<br><a href="tel:+3216813105" class="nu">016 81 31 05</a></p>
-          <p><a href="mailto:info-tienen@vrijclbbrabantoost.be" class="nu">info-tienen@vrijclbbrabantoost.be</a></p>
-          <p>CLB-medewerker van de school: Kay Mertens</p>
+          <p>Vestigingsplaats Tienen<br>Veldbornstraat 18<br>3300 Tienen<br><a class="nu" href="tel:+3216813105">016 81 31 05</a></p><p><a class="nu" href="mailto:info-tienen@vrijclbbrabantoost.be">info-tienen@vrijclbbrabantoost.be</a></p><p>CLB-medewerker van de school: Kay Mertens</p>
         </div>
       </div>
     </div>
@@ -203,11 +202,9 @@
         <span class="eyebrow">Schoolbestuur</span>
         <h2 class="h2" id="bestuur-titel">Aura Scholen vzw</h2>
       </div>
-
       <div class="split">
         <div class="prose">
-          <p><strong>Maatschappelijke zetel</strong><br>Stationsstraat 16, 3440 Zoutleeuw<br><a href="tel:+3211599200" class="nu">+32 11 59 92 00</a></p>
-          <p><strong>Secretariaat</strong><br>Waaibergstraat 41, 3300 Tienen<br><a href="tel:+3216768410" class="nu">+32 16 76 84 10</a></p>
+          <p><strong>Maatschappelijke zetel</strong><br>Stationsstraat 16, 3440 Zoutleeuw<br><a class="nu" href="tel:+3211599200">+32 11 59 92 00</a></p><p><strong>Secretariaat</strong><br>Waaibergstraat 41, 3300 Tienen<br><a class="nu" href="tel:+3216768410">+32 16 76 84 10</a></p>
         </div>
         <div class="info info--warm">
           <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 4 7v6.5c0 4 3.5 6 8 7 4.5-1 8-3 8-7V7l-8-3.5Z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg> Privacy</h3>
@@ -217,12 +214,12 @@
     </div>
   </section>
 
-  <section class="section section--tight section--wit" aria-labelledby="cta-titel">
+  <section class="section section--wit section--tight">
     <div class="wrap">
       <div class="info info--warm">
-        <h2 id="cta-titel" style="font-size:1.3rem;margin-bottom:.6rem">Liever bellen of mailen?</h2>
-        <p>Een contactformulier hebben we bewust niet: bel <a href="tel:+3216814810" class="nu">016 81 48 10</a> of mail <a href="mailto:olv@aurascholen.be" class="nu">olv@aurascholen.be</a>, dan krijg je rechtstreeks antwoord van de school.</p>
-      </div>
+          <h3>Liever bellen of mailen?</h3>
+          <p>Een contactformulier hebben we bewust niet: bel <a class="nu" href="tel:+3216814810">016 81 48 10</a> of mail <a class="nu" href="mailto:olv@aurascholen.be">olv@aurascholen.be</a>, dan krijg je rechtstreeks antwoord van de school.</p>
+        </div>
     </div>
   </section>
 
@@ -238,16 +235,11 @@
       <div class="footer-seats">
         <div class="footer-seat">
           <h3>De school</h3>
-          <p><strong>OLV BaO – Tienen</strong>Rijschoolstraat 2, 3300 Tienen<br>
-            <a href="tel:+3216814810" class="nu">016 81 48 10</a><br>
-            <a href="mailto:olv@aurascholen.be" class="nu">olv@aurascholen.be</a></p>
+          <p><strong>OLV BaO – Tienen</strong>Rijschoolstraat 2, 3300 Tienen<br> <a class="nu" href="tel:+3216814810">016 81 48 10</a><br> <a class="nu" href="mailto:olv@aurascholen.be">olv@aurascholen.be</a></p>
         </div>
         <div class="footer-seat">
           <h3>Schoolbestuur</h3>
-          <p><strong>Aura Scholen vzw — maatschappelijke zetel</strong>Stationsstraat 16, 3440 Zoutleeuw<br>
-            <a href="tel:+3211599200" class="nu">+32 11 59 92 00</a></p>
-          <p style="margin-top:.7rem"><strong>Secretariaat</strong>Waaibergstraat 41, 3300 Tienen<br>
-            <a href="tel:+3216768410" class="nu">+32 16 76 84 10</a></p>
+          <p><strong>Aura Scholen vzw — maatschappelijke zetel</strong>Stationsstraat 16, 3440 Zoutleeuw<br><a class="nu" href="tel:+3211599200">+32 11 59 92 00</a></p><p><strong>Secretariaat</strong>Waaibergstraat 41, 3300 Tienen<br><a class="nu" href="tel:+3216768410">+32 16 76 84 10</a></p>
         </div>
       </div>
     </div>

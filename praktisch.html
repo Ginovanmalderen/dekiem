@@ -13,9 +13,8 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/opensans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/aura-base.css">
+<link rel="stylesheet" href="assets/css/aura-platform.css">
 <link rel="stylesheet" href="assets/css/school.css">
-<script>document.documentElement.classList.add('js');</script>
-<!-- seo:begin - gegenereerd door seo.py, niet handmatig aanpassen -->
 <link rel="canonical" href="https://basisschoololv.viatienen.be/praktisch.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="nl_BE">
@@ -30,6 +29,33 @@
  "@context": "https://schema.org",
  "@graph": [
   {
+   "@type": "School",
+   "@id": "https://basisschoololv.viatienen.be/#school",
+   "name": "OLV BaO – Tienen",
+   "alternateName": "OLV BaO – TIENEN",
+   "url": "https://basisschoololv.viatienen.be/",
+   "description": "OLV BaO – Tienen is een warme basisschool aan de rand van Tienen, vlot bereikbaar te voet, per fiets en met het openbaar vervoer.",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rijschoolstraat 2",
+    "postalCode": "3300",
+    "addressLocality": "Tienen",
+    "addressCountry": "BE"
+   },
+   "parentOrganization": {
+    "@type": "Organization",
+    "name": "Aura Scholen vzw",
+    "url": "https://aurascholen.be"
+   },
+   "sameAs": [
+    "https://aurascholen.be"
+   ],
+   "telephone": "+32 16 81 48 10",
+   "email": "olv@aurascholen.be",
+   "image": "https://basisschoololv.viatienen.be/assets/img/og-beeld.jpg",
+   "logo": "https://basisschoololv.viatienen.be/assets/img/olv-bao-tienen-kleur.svg"
+  },
+  {
    "@type": "WebPage",
    "@id": "https://basisschoololv.viatienen.be/praktisch.html#webpage",
    "url": "https://basisschoololv.viatienen.be/praktisch.html",
@@ -38,31 +64,13 @@
    "inLanguage": "nl-BE",
    "isPartOf": {
     "@type": "WebSite",
-    "name": "olv-tienen",
+    "name": "OLV BaO – Tienen",
     "url": "https://basisschoololv.viatienen.be/"
    }
-  },
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Welkom",
-     "item": "https://basisschoololv.viatienen.be/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Praktisch",
-     "item": "https://basisschoololv.viatienen.be/praktisch.html"
-    }
-   ]
   }
  ]
 }
 </script>
-<!-- seo:eind -->
 </head>
 <body>
 <a class="skip" href="#main">Naar de inhoud</a>
@@ -106,7 +114,7 @@
         <nav class="kruimel" aria-label="Kruimelpad">
           <ol>
             <li><a href="index.html">Home</a></li>
-            <li><span>Praktisch</span></li>
+            <li><span aria-current="page">Praktisch</span></li>
           </ol>
         </nav>
         <h1 id="pagina-titel">Praktisch</h1>
@@ -115,36 +123,35 @@
     </div>
   </section>
 
-  <section class="section section--wit" id="schooluren" aria-labelledby="uren-titel">
+  <section class="section section--wit" id="schooluren" aria-labelledby="schooluren-titel">
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Schooluren</span>
-        <h2 class="h2" id="uren-titel">Hoe ziet een schooldag eruit?</h2>
+        <h2 class="h2" id="schooluren-titel">Hoe ziet een schooldag eruit?</h2>
         <p class="lead">Het secretariaat is dagelijks bereikbaar van 8.00 tot 16.00 uur en op woensdag van 8.00 tot 12.30 uur.</p>
       </div>
-
       <div class="split">
         <div class="cal-rows">
-          <div class="cal-rows__group">
-            <h3>Lesdagen</h3>
-            <dl>
+        <div class="cal-rows__group">
+          <h3>Lesdagen</h3>
+          <dl>
             <div class="cal-rows__row"><dt>maandag</dt><dd>8.30 – 15.25</dd></div>
             <div class="cal-rows__row"><dt>dinsdag</dt><dd>8.30 – 15.25</dd></div>
             <div class="cal-rows__row"><dt>woensdag</dt><dd>8.30 – 12.05</dd></div>
             <div class="cal-rows__row"><dt>donderdag</dt><dd>8.30 – 15.25</dd></div>
             <div class="cal-rows__row"><dt>vrijdag</dt><dd>8.30 – 15.25</dd></div>
-            </dl>
-          </div>
+          </dl>
         </div>
+      </div>
         <div class="cal-rows">
-          <div class="cal-rows__group">
-            <h3>Secretariaat</h3>
-            <dl>
+        <div class="cal-rows__group">
+          <h3>Secretariaat</h3>
+          <dl>
             <div class="cal-rows__row"><dt>ma, di, do, vr</dt><dd>8.00 – 16.00</dd></div>
             <div class="cal-rows__row"><dt>woensdag</dt><dd>8.00 – 12.30</dd></div>
-            </dl>
-          </div>
+          </dl>
         </div>
+      </div>
       </div>
     </div>
   </section>
@@ -156,78 +163,70 @@
         <h2 class="h2" id="opvang-titel">Ferm voor- en naschoolse opvang</h2>
         <p class="lead">Op school wordt buitenschoolse kinderopvang georganiseerd door Ferm.</p>
       </div>
-
       <div class="info-grid">
         <div class="info info--icon">
           <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
           <div>
             <h3>Ferm buitenschoolse kinderopvang</h3>
-            <p>Broedersstraat 6 bus 2, 3300 Tienen<br>
-              <a href="tel:+3216781320" class="nu">016 78 13 20</a><br>
-              <a href="mailto:bko.tienen@samenferm.be" class="nu">bko.tienen@samenferm.be</a></p>
+            <p>Broedersstraat 6 bus 2, 3300 Tienen<br> <a class="nu" href="tel:+3216781320">016 78 13 20</a><br> <a class="nu" href="mailto:bko.tienen@samenferm.be">bko.tienen@samenferm.be</a></p>
           </div>
         </div>
         <div class="info info--icon">
           <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg></span>
           <div>
             <h3>Openingsuren</h3>
-            <p>Maandag, dinsdag, donderdag en vrijdag van 7.00 tot 8.15 uur en van 15.40 tot 18.00 uur.</p>
-            <p style="margin-top:.7rem">Woensdag van 7.00 tot 8.15 uur en van 12.20 tot 18.00 uur.</p>
+            <p>Maandag, dinsdag, donderdag en vrijdag van 7.00 tot 8.15 uur en van 15.40 tot 18.00 uur.</p><p>Woensdag van 7.00 tot 8.15 uur en van 12.20 tot 18.00 uur.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section section--wit" aria-labelledby="huiswerkklas-titel">
+  <section class="section section--wit" aria-labelledby="huiswerk-maken-na-school-titel">
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Huiswerkklas</span>
-        <h2 class="h2" id="huiswerkklas-titel">Huiswerk maken na school</h2>
+        <h2 class="h2" id="huiswerk-maken-na-school-titel">Huiswerk maken na school</h2>
       </div>
-
       <div class="split">
         <div class="prose">
-          <p>Op maandag, dinsdag en donderdag van 15.45 tot 16.15 uur kunnen leerlingen in twee groepen hun huiswerk maken onder begeleiding van een leerkracht. De huiswerkklas is een samenwerking met Ferm en betalend via de naschoolse opvang.</p>
-          <p>Het aantal plaatsen is beperkt. Inschrijven kan via het secretariaat.</p>
+          <p>Op maandag, dinsdag en donderdag van 15.45 tot 16.15 uur kunnen leerlingen in twee groepen hun huiswerk maken onder begeleiding van een leerkracht. De huiswerkklas is een samenwerking met Ferm en betalend via de naschoolse opvang.</p><p>Het aantal plaatsen is beperkt. Inschrijven kan via het secretariaat.</p>
         </div>
         <div class="info info--warm">
           <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10.5 5 8.5 4.5 6 4.5H3.5v13H6c2.5 0 4.5.5 6 2 1.5-1.5 3.5-2 6-2h2.5v-13H18c-2.5 0-4.5.5-6 2Z"/><path d="M12 6.5v13"/></svg> Meer weten?</h3>
-          <p>Op onze pagina Onze school lees je hoe de huiswerkklas past in ons huiswerkbeleid.</p>
-          <p style="margin-top:.9rem"><a class="link-arrow" href="onze-school.html#leren-leren">Naar leren leren en huiswerk <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+          <p>Op onze pagina Onze school lees je hoe de huiswerkklas past in ons huiswerkbeleid.</p><p><a class="link-arrow" href="onze-school.html#leren-leren">Naar leren leren en huiswerk  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section section--warm section--torn" id="bereikbaarheid" aria-labelledby="bereikbaar-titel">
+  <section class="section section--warm section--torn" id="bereikbaarheid" aria-labelledby="bereikbaarheid-titel">
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Bereikbaarheid</span>
-        <h2 class="h2" id="bereikbaar-titel">Zo kom je bij ons</h2>
+        <h2 class="h2" id="bereikbaarheid-titel">Zo kom je bij ons</h2>
         <p class="lead">De school is vlot bereikbaar met het openbaar vervoer en met de auto. Naast de school is een ruime parking.</p>
       </div>
-
       <div class="info info--oranje">
-        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg> Let op: schoolstraat</h3>
-        <p>De Rijschoolstraat is een schoolstraat van 8.00 tot 8.30 uur en van 15.15 tot 15.45 uur, op woensdag van 12.00 tot 12.30 uur. Dan mogen er geen auto’s rijden.</p>
-      </div>
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg> Let op: schoolstraat</h3>
+          <p>De Rijschoolstraat is een schoolstraat van 8.00 tot 8.30 uur en van 15.15 tot 15.45 uur, op woensdag van 12.00 tot 12.30 uur. Dan mogen er geen auto’s rijden.</p>
+        </div>
     </div>
   </section>
 
-  <section class="section section--wit" aria-labelledby="communicatie-titel">
+  <section class="section section--wit" aria-labelledby="zo-blijf-je-op-titel">
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Communicatie</span>
-        <h2 class="h2" id="communicatie-titel">Zo blijf je op de hoogte</h2>
+        <h2 class="h2" id="zo-blijf-je-op-titel">Zo blijf je op de hoogte</h2>
       </div>
-
       <div class="cards cards--2">
-        <article class="card card--pad">
+        <article class="card card--pad reveal">
           <h3>Gimme</h3>
-          <p>Met Gimme sturen we nieuws en foto’s van activiteiten via internet, app of e-mail. Je krijgt enkel berichten die met de klas van je kind te maken hebben en je kan ze vertalen naar een andere taal. Er is ook een tijdlijn en een kalender.</p><p><a rel="noopener" class="link-arrow" href="https://app.gimme.eu/login">Inloggen op Gimme <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+          <p>Met Gimme sturen we nieuws en foto’s van activiteiten via internet, app of e-mail. Je krijgt enkel berichten die met de klas van je kind te maken hebben en je kan ze vertalen naar een andere taal. Er is ook een tijdlijn en een kalender.</p>
+          <p><a class="link-arrow" href="https://app.gimme.eu/login" rel="noopener">Inloggen op Gimme <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
         </article>
-        <article class="card card--pad">
+        <article class="card card--pad reveal">
           <h3>Padlet met activiteiten in Tienen</h3>
           <p>Op onze padlet delen we regelmatig vakantiekampen, sportclubs, culturele activiteiten en andere leuke en leerrijke initiatieven in en rond Tienen. Neem er gerust regelmatig een kijkje.</p>
         </article>
@@ -241,12 +240,11 @@
         <span class="eyebrow">Schooljaar 2026-2027</span>
         <h2 class="h2" id="vakanties-titel">Vrije dagen en vakanties</h2>
       </div>
-
       <div class="split">
         <div class="cal-rows">
-          <div class="cal-rows__group">
-            <h3>Vrije dagen en vakanties</h3>
-            <dl>
+        <div class="cal-rows__group">
+          <h3>Vrije dagen en vakanties</h3>
+          <dl>
             <div class="cal-rows__row cal-rows__row--vrij"><dt>woensdag 21 oktober 2026</dt><dd>Pedagogische studiedag</dd></div>
             <div class="cal-rows__row cal-rows__row--vrij"><dt>maandag 2 t/m zondag 8 november 2026</dt><dd>Herfstvakantie</dd></div>
             <div class="cal-rows__row cal-rows__row--vrij"><dt>woensdag 11 november 2026</dt><dd>Wapenstilstand</dd></div>
@@ -259,21 +257,21 @@
             <div class="cal-rows__row cal-rows__row--vrij"><dt>vrijdag 7 mei 2027</dt><dd>Brugdag</dd></div>
             <div class="cal-rows__row cal-rows__row--vrij"><dt>maandag 17 mei 2027</dt><dd>Pinkstermaandag</dd></div>
             <div class="cal-rows__row cal-rows__row--vrij"><dt>zaterdag 29 mei 2027</dt><dd>Schoolfeest</dd></div>
-            </dl>
-          </div>
+          </dl>
         </div>
+      </div>
         <div class="cal-rows">
-          <div class="cal-rows__group">
-            <h3>Activiteiten</h3>
-            <dl>
+        <div class="cal-rows__group">
+          <h3>Activiteiten</h3>
+          <dl>
             <div class="cal-rows__row"><dt>11 december 2026</dt><dd>Quiz van de ouderraad</dd></div>
             <div class="cal-rows__row"><dt>29 en 30 april 2027</dt><dd>Boerderijklassen</dd></div>
             <div class="cal-rows__row"><dt>16 t/m 18 juni 2027</dt><dd>Zeeklassen</dd></div>
             <div class="cal-rows__row"><dt>28 juni 2027</dt><dd>Proclamatie zesde leerjaar</dd></div>
             <div class="cal-rows__row"><dt>30 augustus 2027</dt><dd>Kijkdag schooljaar 2027-2028</dd></div>
-            </dl>
-          </div>
+          </dl>
         </div>
+      </div>
       </div>
     </div>
   </section>
@@ -285,53 +283,50 @@
         <h2 class="h2" id="kosten-titel">Wat kost een schooljaar?</h2>
         <p class="lead">Dit is een overzicht uit de bijdragelijst van het schoolreglement.</p>
       </div>
-
       <div class="split">
         <div class="cal-rows">
-          <div class="cal-rows__group">
-            <h3>Verplichte activiteiten</h3>
-            <dl>
+        <div class="cal-rows__group">
+          <h3>Verplichte activiteiten</h3>
+          <dl>
             <div class="cal-rows__row"><dt>Zwemmen eerste leerjaar</dt><dd>Gratis, badmuts € 2,50</dd></div>
             <div class="cal-rows__row"><dt>Zwemmen tweede t/m zesde leerjaar</dt><dd>€ 1,50</dd></div>
             <div class="cal-rows__row"><dt>Zwemmuts</dt><dd>€ 2,50</dd></div>
             <div class="cal-rows__row"><dt>Maximumfactuur kleuterschool</dt><dd>€ 55 per leerjaar</dd></div>
             <div class="cal-rows__row"><dt>Maximumfactuur lagere school</dt><dd>€ 110 per leerjaar</dd></div>
-            </dl>
-          </div>
-          <div class="cal-rows__group">
-            <h3>Niet verplicht</h3>
-            <dl>
+          </dl>
+        </div>
+        <div class="cal-rows__group">
+          <h3>Niet verplicht</h3>
+          <dl>
             <div class="cal-rows__row"><dt>Middagtoezicht</dt><dd>€ 15 in het eerste en tweede trimester, € 14 in het derde</dd></div>
             <div class="cal-rows__row"><dt>Zwembrevet</dt><dd>€ 1</dd></div>
             <div class="cal-rows__row"><dt>Schoolrekening op papier</dt><dd>€ 3 per rekening</dd></div>
-            </dl>
-          </div>
+          </dl>
         </div>
+      </div>
         <div class="cal-rows">
-          <div class="cal-rows__group">
-            <h3>Meerdaagse uitstappen</h3>
-            <dl>
+        <div class="cal-rows__group">
+          <h3>Meerdaagse uitstappen</h3>
+          <dl>
             <div class="cal-rows__row"><dt>Boerderijklassen</dt><dd>€ 120</dd></div>
             <div class="cal-rows__row"><dt>Zeeklassen</dt><dd>€ 185</dd></div>
             <div class="cal-rows__row"><dt>Bosklassen</dt><dd>€ 220</dd></div>
             <div class="cal-rows__row"><dt>Maximum</dt><dd>€ 560 per kind voor de volledige duur van het lager onderwijs</dd></div>
-            </dl>
-          </div>
+          </dl>
         </div>
+      </div>
       </div>
     </div>
   </section>
 
-  <section class="section section--tight section--wit" aria-labelledby="cta-titel">
+  <section class="section section--wit section--tight" aria-labelledby="een-vraag-over-de-titel">
     <div class="wrap">
       <div class="cta">
         <div>
-          <h2 id="cta-titel">Een vraag over de schooldag?</h2>
+          <h2 id="een-vraag-over-de-titel">Een vraag over de schooldag?</h2>
           <p>Bel of mail de school: we helpen je graag verder.</p>
         </div>
-        <div class="btn-row">
-          <a class="btn btn--wit" href="contact.html">Neem contact op <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </div>
+        <a class="btn btn--wit" href="contact.html">Neem contact op <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
   </section>
@@ -348,16 +343,11 @@
       <div class="footer-seats">
         <div class="footer-seat">
           <h3>De school</h3>
-          <p><strong>OLV BaO – Tienen</strong>Rijschoolstraat 2, 3300 Tienen<br>
-            <a href="tel:+3216814810" class="nu">016 81 48 10</a><br>
-            <a href="mailto:olv@aurascholen.be" class="nu">olv@aurascholen.be</a></p>
+          <p><strong>OLV BaO – Tienen</strong>Rijschoolstraat 2, 3300 Tienen<br> <a class="nu" href="tel:+3216814810">016 81 48 10</a><br> <a class="nu" href="mailto:olv@aurascholen.be">olv@aurascholen.be</a></p>
         </div>
         <div class="footer-seat">
           <h3>Schoolbestuur</h3>
-          <p><strong>Aura Scholen vzw — maatschappelijke zetel</strong>Stationsstraat 16, 3440 Zoutleeuw<br>
-            <a href="tel:+3211599200" class="nu">+32 11 59 92 00</a></p>
-          <p style="margin-top:.7rem"><strong>Secretariaat</strong>Waaibergstraat 41, 3300 Tienen<br>
-            <a href="tel:+3216768410" class="nu">+32 16 76 84 10</a></p>
+          <p><strong>Aura Scholen vzw — maatschappelijke zetel</strong>Stationsstraat 16, 3440 Zoutleeuw<br><a class="nu" href="tel:+3211599200">+32 11 59 92 00</a></p><p><strong>Secretariaat</strong>Waaibergstraat 41, 3300 Tienen<br><a class="nu" href="tel:+3216768410">+32 16 76 84 10</a></p>
         </div>
       </div>
     </div>

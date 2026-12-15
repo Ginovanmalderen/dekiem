@@ -85,6 +85,10 @@
   --max:1280px;
   --gut:clamp(20px, 4vw, 48px);
   --header-h:82px;
+  /* Hoogte van het woordmerk in de header. De lockups dragen de schoolnaam in
+     twee regels; onder ~70px is die tweede regel niet meer leesbaar. */
+  --logo-h:clamp(52px, 6.4vw, 92px);
+  --logo-h-sm:clamp(46px, 6vw, 56px);
 }
 
 /* ---------- Reset ---------- */
@@ -204,7 +208,33 @@ a[href^="mailto:"].nu{white-space:normal;overflow-wrap:anywhere}
   width:100%; max-width:var(--max); margin-inline:auto; padding-inline:var(--gut);
 }
 .brand{display:flex; align-items:center; flex:none}
-.brand img{width:clamp(196px, 22vw, 248px); height:auto}
+/* Woordmerk: groot genoeg om de tweede regel van het lockup te lezen.
+   Op hoogte sturen, niet op breedte — de viewBoxes verschillen per school. */
+.brand img{height:var(--logo-h); width:auto}
+
+/* Header in twee verdiepingen boven 1040px: logo op rij 1, navigatie op rij 2.
+   Daaronder maakt de mediaquery verderop van de nav een uitklapmenu achter de
+   burger, dus dan bestaat rij 2 niet en blijft het één rij. */
+@media (min-width:1041px){
+  .header-inner{
+    display:grid;
+    grid-template-columns:1fr auto;
+    grid-template-areas:"brand cta" "nav nav";
+    gap:6px 24px;
+    min-height:0;
+    padding-block:10px 6px;
+  }
+  .brand{grid-area:brand}
+  .site-header .header-cta{grid-area:cta;justify-self:end}
+  .nav{grid-area:nav; justify-content:flex-start; gap:2px; border-top:1px solid var(--bruin-08)}
+  .nav a{padding:10px 16px 12px; font-size:.94rem}
+  .nav a[aria-current="page"]::after{bottom:6px}
+  .nav .btn{margin-left:auto}
+  .nav .header-cta{margin-left:auto}
+}
+@media (max-width:1040px){
+  .brand img{height:var(--logo-h-sm)}
+}
 .nav{display:flex; align-items:center; gap:4px}
 .nav a{
   position:relative; padding:10px 14px; border-radius:var(--r-pill);

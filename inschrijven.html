@@ -13,9 +13,8 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/opensans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/aura-base.css">
+<link rel="stylesheet" href="assets/css/aura-platform.css">
 <link rel="stylesheet" href="assets/css/school.css">
-<script>document.documentElement.classList.add('js');</script>
-<!-- seo:begin - gegenereerd door seo.py, niet handmatig aanpassen -->
 <link rel="canonical" href="https://basisschoololv.viatienen.be/inschrijven.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="nl_BE">
@@ -30,6 +29,33 @@
  "@context": "https://schema.org",
  "@graph": [
   {
+   "@type": "School",
+   "@id": "https://basisschoololv.viatienen.be/#school",
+   "name": "OLV BaO – Tienen",
+   "alternateName": "OLV BaO – TIENEN",
+   "url": "https://basisschoololv.viatienen.be/",
+   "description": "OLV BaO – Tienen is een warme basisschool aan de rand van Tienen, vlot bereikbaar te voet, per fiets en met het openbaar vervoer.",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rijschoolstraat 2",
+    "postalCode": "3300",
+    "addressLocality": "Tienen",
+    "addressCountry": "BE"
+   },
+   "parentOrganization": {
+    "@type": "Organization",
+    "name": "Aura Scholen vzw",
+    "url": "https://aurascholen.be"
+   },
+   "sameAs": [
+    "https://aurascholen.be"
+   ],
+   "telephone": "+32 16 81 48 10",
+   "email": "olv@aurascholen.be",
+   "image": "https://basisschoololv.viatienen.be/assets/img/og-beeld.jpg",
+   "logo": "https://basisschoololv.viatienen.be/assets/img/olv-bao-tienen-kleur.svg"
+  },
+  {
    "@type": "WebPage",
    "@id": "https://basisschoololv.viatienen.be/inschrijven.html#webpage",
    "url": "https://basisschoololv.viatienen.be/inschrijven.html",
@@ -38,31 +64,13 @@
    "inLanguage": "nl-BE",
    "isPartOf": {
     "@type": "WebSite",
-    "name": "olv-tienen",
+    "name": "OLV BaO – Tienen",
     "url": "https://basisschoololv.viatienen.be/"
    }
-  },
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Welkom",
-     "item": "https://basisschoololv.viatienen.be/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Inschrijven",
-     "item": "https://basisschoololv.viatienen.be/inschrijven.html"
-    }
-   ]
   }
  ]
 }
 </script>
-<!-- seo:eind -->
 </head>
 <body>
 <a class="skip" href="#main">Naar de inhoud</a>
@@ -94,7 +102,7 @@
         <li><a href="inschrijven.html" aria-current="page">Inschrijven</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
-      <a class="btn btn--primair" href="contact.html">Inschrijven</a>
+      <a class="btn btn--primair" href="inschrijven.html">Inschrijven</a>
     </nav>
   </div>
 </header>
@@ -106,7 +114,7 @@
         <nav class="kruimel" aria-label="Kruimelpad">
           <ol>
             <li><a href="index.html">Home</a></li>
-            <li><span>Inschrijven</span></li>
+            <li><span aria-current="page">Inschrijven</span></li>
           </ol>
         </nav>
         <h1 id="pagina-titel">Inschrijven</h1>
@@ -122,32 +130,17 @@
         <h2 class="h2" id="inschrijven-titel">Zo schrijf je je kind in</h2>
         <p class="lead">Inschrijven kan na afspraak met de directie, telefonisch of per mail.</p>
       </div>
-
       <div class="split">
         <div class="prose">
-          <p>Bel naar <a href="tel:+3216814810" class="nu">016 81 48 10</a> of mail naar <a href="mailto:olv@aurascholen.be" class="nu">olv@aurascholen.be</a>. Wil je liever rechtstreeks de directie contacteren? Dat kan via <a href="mailto:directie.olv@aurascholen.be" class="nu">directie.olv@aurascholen.be</a>.</p>
-          <h3>Instapdata voor kleuters</h3>
-          <p>Je kind kan vanaf 2,5 jaar starten op een vaste instapdag. Die data blijven elk jaar geldig:</p>
-          <ul>
-            <li>de eerste schooldag na de zomervakantie;</li>
-            <li>de eerste schooldag na de herfstvakantie;</li>
-            <li>de eerste schooldag na de kerstvakantie;</li>
-            <li>de eerste schooldag van februari;</li>
-            <li>de eerste schooldag na de krokusvakantie;</li>
-            <li>de eerste schooldag na de paasvakantie;</li>
-            <li>de eerste schooldag na O.-H.-Hemelvaart.</li>
-          </ul>
-          <p>Is je kind al 3 jaar? Dan gelden de instapdata niet en kan het elke schooldag starten in de kleuterklas.</p>
+          <p>Bel naar <a class="nu" href="tel:+3216814810">016 81 48 10</a> of mail naar <a class="nu" href="mailto:olv@aurascholen.be">olv@aurascholen.be</a>. Wil je liever rechtstreeks de directie contacteren? Dat kan via <a class="nu" href="mailto:directie.olv@aurascholen.be">directie.olv@aurascholen.be</a>.</p><h3>Instapdata voor kleuters</h3><p>Je kind kan vanaf 2,5 jaar starten op een vaste instapdag. Die data blijven elk jaar geldig:</p><ul><li>de eerste schooldag na de zomervakantie;</li><li>de eerste schooldag na de herfstvakantie;</li><li>de eerste schooldag na de kerstvakantie;</li><li>de eerste schooldag van februari;</li><li>de eerste schooldag na de krokusvakantie;</li><li>de eerste schooldag na de paasvakantie;</li><li>de eerste schooldag na O.-H.-Hemelvaart.</li></ul><p>Is je kind al 3 jaar? Dan gelden de instapdata niet en kan het elke schooldag starten in de kleuterklas.</p>
         </div>
         <div class="info info--warm">
           <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L3 21l1.9-5.7A8.5 8.5 0 1 1 21 11.5Z"/></svg> Aanmeldsysteem</h3>
-          <p>Voor het aanmeldsysteem verwijzen we je naar <a href="https://www.naarschoolindebuurt.be/aanmelden/" rel="noopener">naarschoolindebuurt.be</a> en <a href="https://naarschoolinvlaanderen.be/" rel="noopener">naarschoolinvlaanderen.be</a>.</p>
-          <p style="margin-top:.9rem"><a class="btn btn--primair" href="mailto:directie.olv@aurascholen.be">Mail de directie</a></p>
+          <p>Voor het aanmeldsysteem verwijzen we je naar <a href="https://www.naarschoolindebuurt.be/aanmelden/" rel="noopener">naarschoolindebuurt.be</a> en <a href="https://naarschoolinvlaanderen.be/" rel="noopener">naarschoolinvlaanderen.be</a>.</p><p><a class="btn btn--primair nu" href="mailto:directie.olv@aurascholen.be">Mail de directie</a></p>
         </div>
       </div>
     </div>
   </section>
-
 
 </main>
 
@@ -161,16 +154,11 @@
       <div class="footer-seats">
         <div class="footer-seat">
           <h3>De school</h3>
-          <p><strong>OLV BaO – Tienen</strong>Rijschoolstraat 2, 3300 Tienen<br>
-            <a href="tel:+3216814810" class="nu">016 81 48 10</a><br>
-            <a href="mailto:olv@aurascholen.be" class="nu">olv@aurascholen.be</a></p>
+          <p><strong>OLV BaO – Tienen</strong>Rijschoolstraat 2, 3300 Tienen<br> <a class="nu" href="tel:+3216814810">016 81 48 10</a><br> <a class="nu" href="mailto:olv@aurascholen.be">olv@aurascholen.be</a></p>
         </div>
         <div class="footer-seat">
           <h3>Schoolbestuur</h3>
-          <p><strong>Aura Scholen vzw — maatschappelijke zetel</strong>Stationsstraat 16, 3440 Zoutleeuw<br>
-            <a href="tel:+3211599200" class="nu">+32 11 59 92 00</a></p>
-          <p style="margin-top:.7rem"><strong>Secretariaat</strong>Waaibergstraat 41, 3300 Tienen<br>
-            <a href="tel:+3216768410" class="nu">+32 16 76 84 10</a></p>
+          <p><strong>Aura Scholen vzw — maatschappelijke zetel</strong>Stationsstraat 16, 3440 Zoutleeuw<br><a class="nu" href="tel:+3211599200">+32 11 59 92 00</a></p><p><strong>Secretariaat</strong>Waaibergstraat 41, 3300 Tienen<br><a class="nu" href="tel:+3216768410">+32 16 76 84 10</a></p>
         </div>
       </div>
     </div>
